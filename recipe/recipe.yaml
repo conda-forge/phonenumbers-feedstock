@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: phonenumbers
-  version: "9.0.44"
+  version: "9.0.45"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 91f44c4085afcb86418b6339502a0957cd643238fad23dee314ea2008c0eaaa4
+  sha256: 965de6fdf10f5f6f2278154ad461713204f75e197f9fa8244710c52808a48794
 
 build:
   number: 0
